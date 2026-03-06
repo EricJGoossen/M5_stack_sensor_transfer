@@ -1,0 +1,33 @@
+{
+    "ROS2.distro": "jazzy",
+    "python.autoComplete.extraPaths": [
+        "/home/fadag/open_dubs_ws/opendubs-core/build/teleop_interface",
+        "/home/fadag/open_dubs_ws/opendubs-core/install/teleop_interface/lib/python3.12/site-packages",
+        "/home/fadag/open_dubs_ws/opendubs-core/build/open_dubs_mocap",
+        "/home/fadag/open_dubs_ws/opendubs-core/install/open_dubs_mocap/lib/python3.12/site-packages",
+        "/home/fadag/open_dubs_ws/opendubs-core/build/main",
+        "/home/fadag/open_dubs_ws/opendubs-core/install/main/lib/python3.12/site-packages",
+        "/home/fadag/open_dubs_ws/opendubs-core/build/data_logging",
+        "/home/fadag/open_dubs_ws/opendubs-core/install/data_logging/lib/python3.12/site-packages",
+        "/home/fadag/open_dubs_ws/opendubs-core/install/interfaces/lib/python3.12/site-packages",
+        "/home/fadag/open_dubs_ws/opendubs-core/build/diagnostics",
+        "/home/fadag/open_dubs_ws/opendubs-core/install/diagnostics/lib/python3.12/site-packages",
+        "/home/fadag/ros2_ws/install/open_dubs_mocap/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/fadag/open_dubs_ws/opendubs-core/build/teleop_interface",
+        "/home/fadag/open_dubs_ws/opendubs-core/install/teleop_interface/lib/python3.12/site-packages",
+        "/home/fadag/open_dubs_ws/opendubs-core/build/open_dubs_mocap",
+        "/home/fadag/open_dubs_ws/opendubs-core/install/open_dubs_mocap/lib/python3.12/site-packages",
+        "/home/fadag/open_dubs_ws/opendubs-core/build/main",
+        "/home/fadag/open_dubs_ws/opendubs-core/install/main/lib/python3.12/site-packages",
+        "/home/fadag/open_dubs_ws/opendubs-core/build/data_logging",
+        "/home/fadag/open_dubs_ws/opendubs-core/install/data_logging/lib/python3.12/site-packages",
+        "/home/fadag/open_dubs_ws/opendubs-core/install/interfaces/lib/python3.12/site-packages",
+        "/home/fadag/open_dubs_ws/opendubs-core/build/diagnostics",
+        "/home/fadag/open_dubs_ws/opendubs-core/install/diagnostics/lib/python3.12/site-packages",
+        "/home/fadag/ros2_ws/install/open_dubs_mocap/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ]
+}
